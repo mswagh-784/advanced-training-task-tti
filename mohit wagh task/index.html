@@ -12,16 +12,14 @@
     </header>
     <center>
         Task
-        <Input type="text" placeholder="Enter Task"></Input>
+        <Input type="text" placeholder="Enter Task" id="task"></Input>
         Task Description
-        <Input type="text" placeholder="Enter Task Description"></Input>
-            <button>Save</button>
+        <Input type="text" placeholder="Enter Task Description" id="task-description"></Input>
+            <button onclick={saveTask()}>Save</button>
     </center>
-    <Section class="todolist">
-        <div class="task-card">
-            <p class="task"></p>
-            <p class="task-description"></p>
-        </div>
-    </Section>
+    <section class="todolist">
+    <div id="task-list"></div>
+    </section>
+    <script src="index.js"></script>
 </body>
 </html>
