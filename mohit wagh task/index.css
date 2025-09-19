@@ -1,0 +1,115 @@
+/* index.css */
+
+/* Reset some defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body background */
+body {
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #4CAF50;
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Center input section */
+center {
+    display: block;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    width: 50%;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Labels text */
+center {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Input fields */
+input[type="text"] {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px #4CAF50;
+}
+
+/* Button styling */
+button {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+    transform: scale(1.05);
+}
+
+/* Task list section */
+.todolist {
+    width: 60%;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+/* Task card */
+.task-card {
+    background: white;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin: 15px 0;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.task-card:hover {
+    transform: scale(1.02);
+}
+
+/* Task title */
+.task {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Task description */
+.task-description {
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 5px;
+}
